@@ -1,0 +1,74 @@
+form {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 25px;
+  background: #FFFDF9; /* Cream */
+  border: 1px solid #E5E5E5; /* Light Border */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Heading inside form (if you have one) */
+form h2 {
+  text-align: center;
+  color: #C59D5F; /* Gold */
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Labels */
+form label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  color: #222222; /* Dark Text */
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Inputs & Textarea */
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+  color: #222222;
+  transition: 0.3s ease;
+}
+
+/* Focus effect (gold glow) */
+form input:focus,
+form textarea:focus {
+  border-color: #C59D5F;
+  box-shadow: 0 0 6px rgba(197, 157, 95, 0.3);
+}
+
+/* Button */
+form button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: #C59D5F; /* Gold */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+form button:hover {
+  background: #b38b4d; /* darker gold */
+}
+
+/* Active click effect */
+form button:active {
+  transform: scale(0.98);
+}

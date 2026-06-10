@@ -1,0 +1,28 @@
+.welcome-section {
+    padding: 50px 10%;
+    text-align: center;
+    background: #fffdf9;
+}
+
+.small-heading {
+    color: #c59d5f;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.welcome-section h2 {
+    margin-top: 10px;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #222;
+    line-height: 1.4;
+}
+
+.welcome-section p {
+    max-width: 500px;
+    margin: 15px auto;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #777;
+}

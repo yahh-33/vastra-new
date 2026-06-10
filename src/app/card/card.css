@@ -1,0 +1,106 @@
+/* Card Container */
+.vastra-card {
+  background: white;
+  border: 1px solid var(--light-border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Hover effect (luxury lift) */
+.vastra-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Image section */
+.card-image {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+/* Zoom on hover */
+.vastra-card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+/* Badge */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--gold);
+  color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  letter-spacing: 1px;
+}
+
+/* Content */
+.card-content {
+  padding: 15px;
+  text-align: center;
+}
+
+/* Title */
+.card-content h3 {
+  margin: 8px 0;
+  font-size: 18px;
+  color: var(--dark-text);
+}
+
+/* Category */
+.category {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* Price section */
+.price-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.price {
+  color: var(--gold);
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #aaa;
+  font-size: 13px;
+}
+
+/* Button */
+.card-content button {
+  background: var(--gold);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-content button:hover {
+  background: #b88b4f;
+}
